@@ -7,7 +7,7 @@
 
 declare(strict_types=1);
 
-require_once __DIR__ . '/SidzyikFunctions.php';
+require_once __DIR__ . '/SamFunctions.php';
 require_once __DIR__ . '/SamFPDF/fpdf.php';
 
 /**
@@ -169,7 +169,5 @@ try {
     $pdf = createGamePDF($games);
     $pdf->Output('I', 'Sam Game Collection.pdf');
 } catch (mysqli_sql_exception $exception) {
-    error_log('Game PDF database error: ' . $exception->getMessage());
-    http_response_code(500);
-    echo 'Unable to generate the game collection report.';
+    echo "Database Error: " . $exception->getMessage();
 }

@@ -16,9 +16,9 @@ declare(strict_types=1);
 function connectDatabase(): mysqli
 {
     $host = 'localhost';
-    $username = 'root';
-    $password = '';
-    $databaseName = 'your_database_name';
+    $username = 'student1';
+    $password = 'pass';
+    $databaseName = 'baseball_01';
 
     $connection = new mysqli($host, $username, $password, $databaseName);
     $connection->set_charset('utf8mb4');
